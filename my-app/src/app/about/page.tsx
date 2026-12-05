@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "关于 | Next.js",
@@ -72,13 +71,6 @@ export default function AboutPage() {
             包裹。
           </p>
         </section>
-
-        <Link
-          href="/"
-          className="self-start rounded-full border border-solid border-black/[.08] px-5 py-2 text-base font-medium transition-colors hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a]"
-        >
-          返回首页
-        </Link>
       </main>
     </div>
   );
